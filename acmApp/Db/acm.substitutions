@@ -35,7 +35,7 @@ file "acm_analog.db"
 {P="\$(P)", DEV="\$(DEV)", REG="TestPilotDiffPhsLo", OFF="42", HOPR="179.999994635582", LOPR="-180", ASLO="5.36441802978516E-06", AOFF="0", PREC="5", EGU="Degrees", DESC="Cav Test Port Pilot Diff Phs Low Limit"}
 {P="\$(P)", DEV="\$(DEV)", REG="GenPilotPhs", OFF="48", HOPR="179.999994635582", LOPR="-180", ASLO="5.36441802978516E-06", AOFF="0", PREC="5", EGU="Degrees", DESC="Tone Generator Pilot Tone Phase"}
 {P="\$(P)", DEV="\$(DEV)", REG="GenPilotDiffPhs", OFF="50", HOPR="179.999994635582", LOPR="-180", ASLO="5.36441802978516E-06", AOFF="0", PREC="5", EGU="Degrees", DESC="Tone Generator Pilot Tone Diff Phs"}
-{P="\$(P)", DEV="\$(DEV)", REG="TimeCheck", OFF="51", HOPR="22776.3417106061", LOPR="0", ASLO="1.06060606060606E-05", AOFF="0", PREC="5", EGU="msec", DESC="FPGA Clock 0.01 Second Time Check"}
+{P="\$(P)", DEV="\$(DEV)", REG="TimeCheck", OFF="51", HOPR="45552.68342", LOPR="0", ASLO="2.12121E-05", AOFF="0", PREC="5", EGU="msec", DESC="FPGA Clock 0.01 Second Time Check"}
 {P="\$(P)", DEV="\$(DEV)", REG="WFPacketDelay", OFF="53", HOPR="695.068181818182", LOPR="0", ASLO="0.010606060606061", AOFF="0", PREC="2", EGU="usec", DESC="Delay Between Waveform Packets"}
 {P="\$(P)", DEV="\$(DEV)", REG="DigitizerTempA", OFF="57", HOPR="84.0699929583073", LOPR="-34.07", ASLO="7.04169273376465E-06", AOFF="25", PREC="5", EGU="C", DESC="Digitizer Board Temperature A"}
 {P="\$(P)", DEV="\$(DEV)", REG="DigitizerTempB", OFF="58", HOPR="84.0699929583073", LOPR="-34.07", ASLO="7.04169273376465E-06", AOFF="25", PREC="5", EGU="C", DESC="Digitizer Board Temperature B"}
